@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "A.M.D Diesel | Mecânica Diesel Móvel em Curitiba e Região",
   description: siteConfig.description,
   alternates: { canonical: "/" },
-  openGraph: { type: "website", locale: "pt_BR", siteName: siteConfig.name, title: "A.M.D Diesel | Mecânica Diesel Móvel em Curitiba e Região", description: siteConfig.description, url: siteConfig.canonicalUrl, images: ["/og-cover.jpg"] },
+  openGraph: { type: "website", locale: "pt_BR", siteName: siteConfig.name, title: "A.M.D Diesel | Mecânica Diesel Móvel em Curitiba e Região", description: siteConfig.description, url: siteConfig.canonicalUrl, images: ["/og-cover.svg"] },
   twitter: { card: "summary_large_image", title: "A.M.D Diesel | Mecânica Diesel Móvel", description: siteConfig.description },
   robots: { index: true, follow: true }
 };
