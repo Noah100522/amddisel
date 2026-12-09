@@ -11,6 +11,6 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true }
 };
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  const jsonLd = { "@context": "https://schema.org", "@type": "AutoRepair", name: siteConfig.legalName, description: siteConfig.description, url: siteConfig.canonicalUrl, areaServed: siteConfig.regions.map((name) => ({ "@type": "City", name })), address: undefined, telephone: undefined };
+  const jsonLd = { "@context": "https://schema.org", "@type": "AutoRepair", name: siteConfig.legalName, description: siteConfig.description, url: siteConfig.canonicalUrl, areaServed: siteConfig.regions.map((name) => ({ "@type": "Place", name })), address: undefined, telephone: undefined };
   return <html lang="pt-BR"><body>{children}<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} /></body></html>;
 }
