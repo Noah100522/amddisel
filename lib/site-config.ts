@@ -4,8 +4,8 @@ export const siteConfig = {
   tagline: "Força e confiança onde o trabalho acontece.",
   description: "Mecânica diesel móvel em Curitiba e região. Manutenção de caminhões e máquinas pesadas diretamente no local do cliente. Solicite seu orçamento.",
   canonicalUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://example.com",
-  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "",
-  whatsappDisplay: process.env.NEXT_PUBLIC_WHATSAPP_DISPLAY ?? "",
+  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "5541999579498",
+  whatsappDisplay: process.env.NEXT_PUBLIC_WHATSAPP_DISPLAY ?? "(41) 99957-9498",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "",
   regions: ["Curitiba", "Pinhais", "Piraquara", "São José dos Pinhais", "Araucária", "Colombo", "Fazenda Rio Grande", "Campo Largo", "Cidade Industrial de Curitiba (CIC)", "Sítio Cercado"],
   services: [
