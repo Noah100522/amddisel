@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">A.M.D Diesel — Mecânica Diesel</title><desc id="desc">Emblema de caminhão frontal com asas em azul e prata, com o nome Mecânica Diesel A.M.D.</desc>
+<defs>
+ <linearGradient id="blue" x2="0" y2="1"><stop stop-color="#67d5ff"/><stop offset=".28" stop-color="#087bff"/><stop offset=".62" stop-color="#003b9e"/><stop offset="1" stop-color="#06152e"/></linearGradient>
+ <linearGradient id="chrome" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".22" stop-color="#aeb9c8"/><stop offset=".48" stop-color="#fff"/><stop offset=".7" stop-color="#687586"/><stop offset="1" stop-color="#e9eef5"/></linearGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#172d49"/><stop offset="1" stop-color="#02060d"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-30%" width="140%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="7"/><feOffset dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".75"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g filter="url(#shadow)" stroke="#06142b" stroke-width="12" stroke-linejoin="round">
+ <path d="M570 175 35 95 195 178 65 184 255 240 545 228Z" fill="url(#blue)"/>
+ <path d="m630 175 535-80-160 83 130 6-190 56-290-12Z" fill="url(#blue)"/>
+ <path d="M80 112 500 174 280 177 150 143Z" fill="url(#chrome)" stroke-width="7"/>
+ <path d="m1120 112-420 62 220 3 130-34Z" fill="url(#chrome)" stroke-width="7"/>
+ <path d="M410 235 545 95 655 95 790 235 735 265 465 265Z" fill="#07101f"/>
+ <path d="M485 202 505 90 695 90 715 202 680 242 520 242Z" fill="url(#chrome)" stroke-width="10"/>
+ <path d="M515 115 Q600 78 685 115 L672 169 528 169Z" fill="url(#glass)" stroke-width="7"/>
+ <path d="M535 181H665V236H535Z" fill="#07101b" stroke="url(#chrome)" stroke-width="8"/>
+ <path d="M555 187V230 M578 187V230 M600 187V230 M622 187V230 M645 187V230" stroke="url(#chrome)" stroke-width="8"/>
+ <path d="M468 145 430 182 450 238 495 230 505 168Z" fill="url(#blue)"/>
+ <path d="m732 145 38 37-20 56-45-8-10-62Z" fill="url(#blue)"/>
+ <path d="M438 182h52v27h-52z M710 182h52v27h-52z" fill="url(#chrome)" stroke-width="5"/>
+ <path d="M470 90 450 15 478 28 500 91 M730 90l20-75-28 13-22 63" fill="url(#chrome)" stroke-width="8"/>
+ <path d="M500 270H700L760 300H440Z" fill="url(#blue)"/>
+ <path d="M45 250H1155L1095 310H105L45 250Z" fill="url(#blue)" stroke-width="8"/>
+</g>
+<g fill="url(#chrome)" stroke="#07162f" stroke-width="10" paint-order="stroke">
+ <text x="600" y="280" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="104" font-weight="900" font-style="italic" letter-spacing="-5">MECÂNICA DIESEL</text>
+ <text x="600" y="365" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="94" font-weight="900" font-style="italic" letter-spacing="8">A.M.D</text>
+</g>
+<path d="M75 292H1125M235 377H965" stroke="#087bff" stroke-width="5" opacity=".95"/>
+</svg>
