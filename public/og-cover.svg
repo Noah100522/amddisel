@@ -1,1 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#18130a"/><stop offset="1" stop-color="#050505"/></linearGradient><linearGradient id="y"><stop stop-color="#ffdf80"/><stop offset="1" stop-color="#b87900"/></linearGradient></defs><rect width="1200" height="630" fill="url(#g)"/><path d="M0 500 1200 170M0 570 1200 240" stroke="#ffbf00" stroke-opacity=".15" stroke-width="2"/><circle cx="970" cy="320" r="220" fill="none" stroke="#ffbf00" stroke-opacity=".2" stroke-width="2"/><circle cx="970" cy="320" r="175" fill="none" stroke="#c0c0c0" stroke-opacity=".15" stroke-width="22"/><text x="80" y="180" fill="#ffbf00" font-family="Arial" font-size="24" font-weight="700" letter-spacing="8">MECÂNICA DIESEL MÓVEL</text><text x="75" y="330" fill="#fff" font-family="Arial" font-size="112" font-weight="900" letter-spacing="-5">A.M.D DIESEL</text><text x="82" y="410" fill="#c0c0c0" font-family="Arial" font-size="32" letter-spacing="3">CURITIBA E REGIÃO METROPOLITANA</text><rect x="82" y="465" width="240" height="8" fill="url(#y)"/><text x="82" y="530" fill="#fff" font-family="Arial" font-size="22" font-weight="700">A FORÇA VAI ATÉ VOCÊ.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b2d"/><stop offset="1" stop-color="#05070b"/></linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#66d8ff"/><stop offset=".45" stop-color="#087bff"/><stop offset="1" stop-color="#003b9e"/></linearGradient>
+  <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#aeb9c8"/><stop offset="1" stop-color="#e9eef5"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<path d="M0 500 1200 170M0 570 1200 240" stroke="#087bff" stroke-opacity=".15" stroke-width="2"/>
+<circle cx="980" cy="315" r="220" fill="none" stroke="#087bff" stroke-opacity=".22" stroke-width="3"/>
+<path d="M940 175 720 125l80 75-65 5 140 65 65-25zm80 0 220-50-80 75 65 5-140 65-65-25z" fill="url(#blue)" stroke="#06142b" stroke-width="8" stroke-linejoin="round"/>
+<path d="M840 260h280l45 85v95H795v-95z" fill="url(#silver)" stroke="#07162f" stroke-width="12" stroke-linejoin="round"/>
+<path d="M880 285h200l35 65H845z" fill="#102943" stroke="#07162f" stroke-width="8"/>
+<path d="M865 365h230M900 360v-70m50 70v-70m50 70v-70m50 70v-70" stroke="#dce8f7" stroke-width="10"/>
+<text x="80" y="165" fill="#66d8ff" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="8">MECÂNICA DIESEL MÓVEL</text>
+<text x="72" y="320" fill="url(#silver)" font-family="Arial,sans-serif" font-size="100" font-weight="900" letter-spacing="-5">A.M.D DIESEL</text>
+<text x="82" y="390" fill="#b7c3d4" font-family="Arial,sans-serif" font-size="30" letter-spacing="3">CURITIBA E REGIÃO METROPOLITANA</text>
+<rect x="82" y="455" width="240" height="8" fill="url(#blue)"/>
+<text x="82" y="525" fill="#fff" font-family="Arial,sans-serif" font-size="26" font-weight="700">A FORÇA VAI ATÉ VOCÊ.</text>
+</svg>
